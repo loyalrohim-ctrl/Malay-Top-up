@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>Malay Top Up | Free Fire Diamonds</title>
+<style>
+:root{--bg:#090d18;--panel:#111a2c;--panel2:#17243a;--gold:#ffc857;--cyan:#54d7ff;--muted:#a9b7cc;--white:#f7f9ff;--line:#263650}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#173454 0,transparent 34%),var(--bg);color:var(--white);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 24px}.brand{font-weight:900;letter-spacing:1px;font-size:21px}.brand span{color:var(--gold)}.tag{font-size:12px;color:var(--cyan);border:1px solid #28506a;padding:6px 10px;border-radius:30px}
+.hero{padding:30px 22px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(130deg,#15243a,#0d1423 65%);overflow:hidden}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(30px,7vw,52px);line-height:1.04;margin:10px 0}.hero p{color:var(--muted);max-width:570px}.notice{margin-top:18px;padding:12px 14px;border-radius:12px;background:#342b18;color:#ffe2a0;border:1px solid #725b28;font-size:13px}
+main{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}.card h2{margin:0 0 14px;font-size:20px}.step{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1px}
+label{display:block;margin:14px 0 7px;font-weight:700;font-size:14px}input,select{width:100%;padding:14px;border-radius:12px;border:1px solid #354864;background:#0b1220;color:white;font-size:16px;outline:none}input:focus,select:focus{border-color:var(--cyan)}
+.packages{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.pkg{border:1px solid #344760;background:#0d1626;color:white;border-radius:14px;padding:14px;text-align:left;cursor:pointer}.pkg strong{display:block;font-size:18px}.pkg small{color:var(--muted)}.pkg.active{border:2px solid var(--gold);background:#2b261b}.price{color:var(--gold);font-weight:800;margin-top:6px}
+button.primary{width:100%;padding:15px;border:0;border-radius:13px;background:linear-gradient(90deg,var(--gold),#ffdf8a);color:#17120a;font-size:16px;font-weight:900;margin-top:18px;cursor:pointer}
+.summary{background:#0b1322;border-radius:14px;padding:15px;margin-top:16px;border:1px solid var(--line)}.summary p{margin:5px 0;color:var(--muted);font-size:14px}.summary b{color:white}.result{display:none;margin-top:14px;padding:14px;border-radius:12px;background:#102b2a;border:1px solid #24635d}.result code{word-break:break-word;color:#b6fff1}.foot{color:var(--muted);font-size:12px;text-align:center;padding:28px 8px}.links a{color:var(--cyan);text-decoration:none}
+@media(max-width:720px){main{grid-template-columns:1fr}.top{align-items:flex-start}.hero{padding:25px 18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand">MALAY <span>TOP UP</span></div><div class="tag">MALAYSIA • FREE FIRE</div></header>
+<section class="hero">
+<div class="eyebrow">Fast • Simple • Secure</div>
+<h1>Top up your<br><span style="color:var(--gold)">Free Fire</span> diamonds</h1>
+<p>Choose a package, enter your Player UID and prepare your order. This is the first website preview for Malay Top Up.</p>
+<div class="notice"><b>Preview mode:</b> Online payment and automatic diamond delivery are not connected yet. Do not collect payment until an authorized supplier and payment gateway have been configured.</div>
+</section>
+<main>
+<section class="card">
+<div class="step">STEP 01 — PLAYER DETAILS</div><h2>Enter your Player UID</h2>
+<label for="uid">Free Fire Player UID</label><input id="uid" inputmode="numeric" autocomplete="off" placeholder="Enter your numeric Player UID" maxlength="20">
+<div class="step" style="margin-top:24px">STEP 02 — SELECT PACKAGE</div><h2>Diamond packages</h2>
+<div class="packages" id="packages">
+<button class="pkg active" data-diamonds="25"><strong>💎 25 Diamonds</strong><small>Starter package</small><div class="price">Price to be confirmed</div></button>
+<button class="pkg" data-diamonds="50"><strong>💎 50 Diamonds</strong><small>Popular choice</small><div class="price">Price to be confirmed</div></button>
+<button class="pkg" data-diamonds="115"><strong>💎 115 Diamonds</strong><small>Value package</small><div class="price">Price to be confirmed</div></button>
+<button class="pkg" data-diamonds="240"><strong>💎 240 Diamonds</strong><small>Value package</small><div class="price">Price to be confirmed</div></button>
+<button class="pkg" data-diamonds="610"><strong>💎 610 Diamonds</strong><small>Big package</small><div class="price">Price to be confirmed</div></button>
+<button class="pkg" data-diamonds="1240"><strong>💎 1,240 Diamonds</strong><small>Big package</small><div class="price">Price to be confirmed</div></button>
+</div>
+<label for="contact">Your contact (optional)</label><input id="contact" placeholder="WhatsApp number or email">
+<button class="primary" id="makeOrder">Prepare order summary</button>
+<div class="result" id="result"><b>Order summary created</b><p id="orderText"></p><button class="primary" id="copyOrder" style="margin-top:8px">Copy order details</button></div>
+</section>
+<aside class="card">
+<div class="step">STEP 03 — ORDER INFORMATION</div><h2>Your order</h2>
+<div class="summary"><p>Game: <b>Free Fire</b></p><p>Region: <b>Malaysia</b></p><p>Player UID: <b id="sumUid">Not entered</b></p><p>Package: <b id="sumPkg">25 Diamonds</b></p><p>Price: <b>To be confirmed</b></p><p>Delivery: <b>Not connected yet</b></p></div>
+<h2 style="margin-top:22px">How it will work</h2>
+<p style="color:var(--muted);font-size:14px">1. Enter your UID.<br>2. Select your diamond package.<br>3. Pay through the approved checkout.<br>4. The authorized supplier fulfils the top-up.<br>5. Receive an order confirmation.</p>
+<div class="notice" style="background:#14263a;border-color:#28506a;color:#ccecff">Never share your game password or OTP. A legitimate UID top-up should not require your password.</div>
+</aside>
+</main>
+<footer class="foot">© <span id="year"></span> Malay Top Up. Independent top-up store concept; not affiliated with or endorsed by Garena or Free Fire. <div class="links"><a href="https://shop.garena.my/" target="_blank" rel="noopener">Garena Official Top Up Center</a></div></footer>
+</div>
+<script>
+let selected=25;
+const pkgButtons=[...document.querySelectorAll('.pkg')];
+pkgButtons.forEach(b=>b.addEventListener('click',()=>{pkgButtons.forEach(x=>x.classList.remove('active'));b.classList.add('active');selected=Number(b.dataset.diamonds);document.getElementById('sumPkg').textContent=selected.toLocaleString()+' Diamonds';}));
+const uid=document.getElementById('uid');
+uid.addEventListener('input',()=>document.getElementById('sumUid').textContent=uid.value.trim()||'Not entered');
+document.getElementById('makeOrder').addEventListener('click',()=>{
+ const id=uid.value.trim();
+ if(!/^[0-9]{5,20}$/.test(id)){alert('Please enter a valid numeric Player UID (5–20 digits).');uid.focus();return;}
+ const ref='MTU-'+Date.now().toString().slice(-8);
+ const text=`Malay Top Up — order request\nReference: ${ref}\nGame: Free Fire (Malaysia)\nPlayer UID: ${id}\nPackage: ${selected} Diamonds\nContact: ${document.getElementById('contact').value.trim()||'Not provided'}\nPrice/payment: Not configured — do not pay yet.\nFulfilment: Not connected yet.`;
+ document.getElementById('orderText').textContent=text;
+ document.getElementById('result').style.display='block';
+ document.getElementById('copyOrder').onclick=async()=>{try{await navigator.clipboard.writeText(text);alert('Order details copied. This is only a preview request, not a paid order.');}catch(e){alert(text);}};
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
